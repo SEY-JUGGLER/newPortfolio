@@ -16,7 +16,7 @@
    })();
 </script>
 
-    <title>EL HADJI MOR SEYE | Développeur Web</title>
+    <title>EL HADJI MOR SEYE | Full Stack → IA &amp; Big Data</title>
     <link rel="stylesheet" href="styles/styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,16 +28,20 @@
       referrerpolicy="no-referrer"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Kanit:wght@500;600;700;800;900&family=Noto+Sans+JP:wght@500;700;900&display=swap"
       rel="stylesheet"
     />
     <link rel="shortcut icon" href="" />
   </head>
   <body>
+    <!-- Fond « vidéo 3D » Shikamaru Nara (Kage Jutsu) -->
+    <canvas id="shadowStage" class="shadow-stage" aria-hidden="true"></canvas>
+    <div class="stage-scrim" aria-hidden="true"></div>
+
     <!-- Navigation -->
     <nav class="navbar">
       <div class="nav-container">
-        <a href="#home" class="nav-logo">THIS<span>EMS</span></a>
+        <a href="#home" class="nav-logo"><span class="hanko" aria-hidden="true">影</span>THIS<span>EMS</span></a>
         <ul class="nav-links">
           <li><a href="#home" class="nav-link active">Accueil</a></li>
           <li><a href="#about" class="nav-link">À propos</a></li>
@@ -62,9 +66,14 @@
         <div class="gradient-orb orb-1"></div>
         <div class="gradient-orb orb-2"></div>
         <div class="gradient-orb orb-3"></div>
+        <div class="manga-kanji-bg" aria-hidden="true">影</div>
+        <div class="shuriken" aria-hidden="true"></div>
+        <div class="ink-slash ink-slash-1" aria-hidden="true"></div>
+        <div class="ink-slash ink-slash-2" aria-hidden="true"></div>
       </div>
       <div class="hero-content">
         <div class="hero-text reveal">
+          <p class="manga-chapter">CHAPITRE 01 <span>・</span> LE STRATÈGE</p>
           <p class="hero-subtitle">Bonjour, je suis</p>
           <h1 class="hero-title">
             EL HADJI MOR<br />
@@ -75,8 +84,9 @@
             <span class="typing-cursor">|</span>
           </div>
           <p class="hero-description">
-            Développeur web passionné par la création d'expériences numériques
-            esthétiques, performantes et centrées sur l'utilisateur.
+            Développeur Full Stack en transition vers l'intelligence artificielle
+            et la science des données. Je conçois des solutions numériques
+            intelligentes, performantes et centrées sur l'utilisateur.
           </p>
           <div class="hero-buttons">
             <a
@@ -118,7 +128,7 @@
               <i class="fab fa-facebook-f"></i>
             </a>
             <a
-              href="https://wa.me/qr/XASTU4ZINMPXN1"
+              href="https://wa.me/221772559226?text=Bonjour%20El%20Hadji%20Mor%20Seye%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio.%0A%0AProfil%20GitHub%20%3A%20https%3A%2F%2Fgithub.com%2FSEY-JUGGLER%2F%0AProfil%20LinkedIn%20%3A%20https%3A%2F%2Fwww.linkedin.com%2Fin%2Fel-hadji-mor-seye-210aba287"
               target="_blank"
               class="social-link"
               aria-label="WhatsApp"
@@ -128,9 +138,13 @@
           </div>
         </div>
         <div class="hero-image reveal">
-          <div class="hero-image-wrapper">
+          <div class="hero-image-wrapper manga-stage">
             <div class="hero-image-glow w-150 h-200"></div>
+            <div class="shadow-clone clone-1" aria-hidden="true"></div>
+            <div class="shadow-clone clone-2" aria-hidden="true"></div>
             <img src="img/pp (2).jpg" alt="EL HADJI MOR SEYE" />
+            <span class="hanko-stamp" aria-hidden="true">影</span>
+            <span class="panel-tag" aria-hidden="true">PANEL 01 / NARA STYLE</span>
           </div>
           <div class="hero-stats">
             <div class="hero-stat">
@@ -169,12 +183,12 @@
         </div>
         <div class="about-grid">
           <div class="about-content reveal">
-            <h3>Développeur Web & Étudiant en Licence</h3>
+            <h3>Développeur Full Stack & Étudiant en Master 1 IA &amp; Big Data</h3>
             <p>
-              Je suis actuellement étudiant en Licence 2 à l'Université Alioune
-              Diop de Bambey. Passionné par le développement web, je combine
-              créativité et expertise pour concevoir des sites modernes et
-              fonctionnels.
+              Après l'obtention de ma Licence en Développement et Administration
+              d'Applications à l'Université Alioune Diop de Bambey, je poursuis
+              actuellement mes études en Master 1 Intelligence Artificielle et
+              Big Data à l'École Supérieure Polytechnique de Dakar.
             </p>
             <p>
               Mon parcours académique est jalonné de projets innovants qui
@@ -283,15 +297,133 @@
           </div>
         </div>
 
-        <!-- Timeline -->
+        <!-- Parcours : de la Full Stack à l'Intelligence Artificielle -->
         <div class="section-header reveal" style="margin-top: 6rem">
           <span class="section-number">02</span>
           <h2 class="section-title">
-            Diplômes & <span class="gradient-text">Certificats</span>
+            Diplômes &amp; <span class="gradient-text">Parcours</span>
           </h2>
           <div class="section-line"></div>
         </div>
+
+        <div class="evolution-intro reveal manga-panel">
+          <span class="hanko-stamp evolution-seal" aria-hidden="true">影</span>
+          <span class="evolution-kanji" aria-hidden="true">影の進化 ・ 戦略</span>
+          <span class="evolution-eyebrow">PARCOURS ACADÉMIQUE &amp; PROFESSIONNEL</span>
+          <h3 class="evolution-title">
+            FROM FULL STACK DEVELOPMENT TO ARTIFICIAL INTELLIGENCE
+          </h3>
+          <p>
+            « Mon parcours évolue de la conception et du développement
+            d'applications vers les domaines de l'intelligence artificielle et
+            de l'exploitation intelligente des données.
+          </p>
+          <p>
+            Après l'obtention de ma Licence en Développement et Administration
+            d'Applications à l'Université Alioune Diop de Bambey, je poursuis
+            actuellement mes études en Master 1 Intelligence Artificielle et Big
+            Data à l'École Supérieure Polytechnique de Dakar.
+          </p>
+          <p>
+            Mon ambition est de combiner mes compétences en développement
+            logiciel, systèmes d'information et technologies de la donnée pour
+            concevoir des solutions numériques intelligentes, performantes et
+            innovantes. »
+          </p>
+        </div>
+
+        <!-- Timeline 3D d'évolution -->
+        <div class="evolution-stage-wrap reveal">
+          <div class="evolution-track">
+            <div class="evolution-rail" aria-hidden="true"></div>
+            <div class="shadow-tendril tendril-1" aria-hidden="true"></div>
+            <div class="shadow-tendril tendril-2" aria-hidden="true"></div>
+
+            <article class="evolution-card" data-depth="1">
+              <div class="evolution-card-inner">
+                <div class="evolution-node"><span>01</span></div>
+                <span class="evolution-tag">UADB — FONDATIONS</span>
+                <h4>Licence en Développement et Administration d'Applications</h4>
+                <p class="evolution-org">Université Alioune Diop de Bambey (UADB)</p>
+                <p class="evolution-desc">
+                  Acquisition des bases en programmation, bases de données,
+                  modélisation et conception d'applications.
+                </p>
+                <ul class="evolution-list">
+                  <li>Programmation &amp; algorithmique</li>
+                  <li>Bases de données &amp; modélisation</li>
+                  <li>Conception d'applications</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="evolution-card" data-depth="2">
+              <div class="evolution-card-inner">
+                <div class="evolution-node"><span>02</span></div>
+                <span class="evolution-tag">EXPÉRIENCES — CONSTRUCTION</span>
+                <h4>Projets Full Stack &amp; expériences terrain</h4>
+                <p class="evolution-org">Bakeli School · Hackathons · Projets numériques</p>
+                <p class="evolution-desc">
+                  Projets Full Stack, expérience chez Bakeli School,
+                  participation aux hackathons et projets numériques.
+                </p>
+                <ul class="evolution-list">
+                  <li>Applications Full Stack</li>
+                  <li>Expérience chez Bakeli School</li>
+                  <li>Hackathons &amp; projets numériques</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="evolution-card evolution-card--current" data-depth="3">
+              <div class="evolution-card-inner">
+                <div class="evolution-node"><span>03</span></div>
+                <div class="evolution-card-top">
+                  <span class="evolution-tag">ESP DAKAR — NOUVEAU CHAPITRE</span>
+                  <span class="currently-studying">
+                    <i class="fas fa-circle" aria-hidden="true"></i>
+                    CURRENTLY STUDYING
+                  </span>
+                </div>
+                <h4>Master 1 en Intelligence Artificielle et Big Data</h4>
+                <p class="evolution-org">École Supérieure Polytechnique de Dakar (ESP Dakar)</p>
+                <p class="evolution-status">En cours — Master 1, année académique 2026–2027</p>
+                <p class="evolution-desc">
+                  Approfondissement des domaines de l'IA, de la science des
+                  données, du traitement numérique et des systèmes intelligents.
+                </p>
+                <ul class="evolution-list">
+                  <li>Intelligence artificielle &amp; science des données</li>
+                  <li>Traitement numérique &amp; Big Data</li>
+                  <li>Systèmes intelligents</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Détail des diplômes & certificats -->
+        <div class="subsection-header reveal">
+          <h3>Diplômes &amp; <span class="gradient-text">Certificats</span></h3>
+        </div>
         <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content timeline-content--current">
+              <span class="timeline-date">2026 - 2027</span>
+              <h4>
+                Master 1 Intelligence Artificielle et Big Data
+                <span>En cours</span>
+              </h4>
+              <p class="timeline-school">École Supérieure Polytechnique de Dakar (ESP Dakar)</p>
+              <p class="timeline-status">En cours — Master 1, année académique 2026–2027</p>
+              <ul>
+                <li>Intelligence artificielle et science des données</li>
+                <li>Traitement numérique et systèmes intelligents</li>
+                <li>Technologies de la donnée et Big Data</li>
+              </ul>
+            </div>
+          </div>
           <div class="timeline-item reveal">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
@@ -779,7 +911,8 @@
                 </div>
                 <div>
                   <span class="contact-label">Éducation</span>
-                  <p>Université Alioune Diop, Bambey</p>
+                  <p>Master 1 IA &amp; Big Data (en cours) — ESP Dakar</p>
+                  <p>Licence Développement &amp; Administration d'Applications — UADB</p>
                 </div>
               </div>
               <div class="contact-item">
@@ -818,7 +951,7 @@
                 <i class="fab fa-facebook-f"></i>
               </a>
               <a
-                href="https://wa.me/qr/XASTU4ZINMPXN1"
+                href="https://wa.me/221772559226?text=Bonjour%20El%20Hadji%20Mor%20Seye%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio.%0A%0AProfil%20GitHub%20%3A%20https%3A%2F%2Fgithub.com%2FSEY-JUGGLER%2F%0AProfil%20LinkedIn%20%3A%20https%3A%2F%2Fwww.linkedin.com%2Fin%2Fel-hadji-mor-seye-210aba287"
                 target="_blank"
                 class="social-link"
                 aria-label="WhatsApp"
@@ -889,6 +1022,7 @@
       </div>
     </footer>
 
+    <script src="shadow-stage.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

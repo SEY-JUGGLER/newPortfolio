@@ -23,6 +23,23 @@
     }
   }
   .timeline::before { left: 0; transform: none; }
+
+  .evolution-track {
+    grid-template-columns: 1fr;
+    max-width: 620px;
+    margin: 0 auto;
+    gap: 2.5rem;
+  }
+  .evolution-rail,
+  .evolution-stage-wrap::before { display: none; }
+  .evolution-card,
+  .evolution-card[data-depth='1'],
+  .evolution-card[data-depth='2'],
+  .evolution-card[data-depth='3'] {
+    --base-ry: 0deg;
+    --base-rx: 0deg;
+    --base-tz: 0px;
+  }
 }
 
 @media screen and (max-width: 768px) {
@@ -54,4 +71,14 @@
   .about-stats-grid { grid-template-columns: repeat(2, 1fr); }
   .form-row { grid-template-columns: 1fr; }
   .hero-stats { gap: 1.5rem; }
+  .evolution-intro { padding: 1.75rem 1.4rem; }
+  .evolution-card-inner { padding: 1.6rem 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .evolution-card {
+    transform: none !important;
+    transition: none;
+  }
+  .currently-studying i { animation: none; }
 }

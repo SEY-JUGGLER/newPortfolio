@@ -67,9 +67,9 @@
   const typingText = document.querySelector('.typing-text');
   if (typingText) {
     const words = [
-      'Développeur Web',
-      'UI/UX Designer',
-      'Freelance',
+      'Développeur Full Stack',
+      'IA & Big Data',
+      'Étudiant en Master 1',
       'Passionné du Web'
     ];
     let wordIndex = 0;
@@ -246,16 +246,53 @@
     setTimeout(() => msg.remove(), 5000);
   }
 
-  // ─── Parallax effect on hero orbs ───
+  // ─── 3D Interactive Tilt (manga panels & shadow timeline) ───
+  const tiltCards = document.querySelectorAll(
+    '.evolution-card, .portfolio-grid .portfolio-card, .blogs-grid .blog-card'
+  );
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  if (tiltCards.length && !reducedMotion && finePointer) {
+    tiltCards.forEach(card => {
+      const isEvolution = card.classList.contains('evolution-card');
+      const strength = isEvolution ? 6 : 4;
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.setProperty('--tilt-y', `${x * strength}deg`);
+        card.style.setProperty('--tilt-x', `${-y * strength}deg`);
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.setProperty('--tilt-y', '0deg');
+        card.style.setProperty('--tilt-x', '0deg');
+      });
+    });
+  }
+
+  // ─── Parallax 3D : orbes, kanji & portrait (Kage Jutsu) ───
+  const heroPortrait = document.querySelector('.hero-image-wrapper');
+  const kanjiBg = document.querySelector('.manga-kanji-bg');
+
   document.addEventListener('mousemove', e => {
-    const orbs = document.querySelectorAll('.gradient-orb');
-    if (orbs.length === 0) return;
     const x = (e.clientX / window.innerWidth - 0.5) * 20;
     const y = (e.clientY / window.innerHeight - 0.5) * 20;
+    const orbs = document.querySelectorAll('.gradient-orb');
     orbs.forEach((orb, i) => {
       const factor = (i + 1) * 5;
       orb.style.transform = `translate(${x * factor}px, ${y * factor}px)`;
     });
+    if (!reducedMotion && finePointer) {
+      if (heroPortrait) {
+        heroPortrait.style.setProperty('--p-y', `${x * 0.35}deg`);
+        heroPortrait.style.setProperty('--p-x', `${-y * 0.35}deg`);
+      }
+      if (kanjiBg) {
+        kanjiBg.style.transform =
+          `translate(calc(-50% + ${-x * 1.2}px), calc(-50% + ${-y * 1.2}px)) rotate(-8deg) translateZ(-120px)`;
+      }
+    }
   });
 
 })();
